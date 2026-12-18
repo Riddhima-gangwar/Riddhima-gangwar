@@ -55,6 +55,7 @@ status: Open to web / full-stack internship opportunities
 
 - 🥇 **Top 10** — Odoo Hackathon 2026 Grand Finale (20,000+ participants)
 - 🥉 **3rd Prize** — HACK AI Season 2 (600+ teams)
+- 🥉 **3rd Prize** — MMEC x Unstop
 - 🇮🇳 **Grand Finale** — Smart India Hackathon 2025
 
 ## 📊 GitHub Stats
